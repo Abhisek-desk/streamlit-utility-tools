@@ -101,11 +101,6 @@ https://github.com/Abhisek-desk/streamlit-utility-tools
 
 ---
 
-## LinkedIn
-
-
----
-
 # 📊 Application Workflow
 
 ```text
