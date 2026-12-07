@@ -186,5 +186,5 @@ Through this project, I gained practical experience in:
 
 ## ABHISEK MISHRA 🤗
 
-- LinkedIn: www.linkedin.com/in/abhisek-mishraa
+- LinkedIn: www.linkedin.com/in/abhisek-mishraaa
 - GitHub:https://github.com/Abhisek-desk/
